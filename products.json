@@ -1,0 +1,690 @@
+[
+  {
+    "category": "vzmetnice",
+    "name": "Cosmos",
+    "product_url": "https://lagea.com/izdelek/cosmos/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/vzmetnica-cosmos.jpg",
+    "image_file": "vzmetnice\\01_cosmos.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "vzmetnice",
+    "name": "Merkur",
+    "product_url": "https://lagea.com/izdelek/merkur/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_40.jpg",
+    "image_file": "vzmetnice\\02_merkur.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "7pocket",
+    "product_url": "https://lagea.com/izdelek/7pocket/",
+    "image_url": "https://lagea.com/wp-content/uploads/2022/03/7pocket.jpg",
+    "image_file": "zepkaste-vzmetnice\\01_7pocket.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Atlanta",
+    "product_url": "https://lagea.com/izdelek/atlanta/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/05/atlanta.webp",
+    "image_file": "zepkaste-vzmetnice\\02_atlanta.webp",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Emotion",
+    "product_url": "https://lagea.com/izdelek/emotion/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/05/emotion.webp",
+    "image_file": "zepkaste-vzmetnice\\03_emotion.webp",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Gloria",
+    "product_url": "https://lagea.com/izdelek/gloria/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/09/Lagea_lezisca_36.jpg",
+    "image_file": "zepkaste-vzmetnice\\04_gloria.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Medical Wool Micropocket",
+    "product_url": "https://lagea.com/izdelek/medicalwoolmicropocket/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_32.jpg",
+    "image_file": "zepkaste-vzmetnice\\05_medical-wool-micropocket.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Prestige Tencel Micropocket",
+    "product_url": "https://lagea.com/izdelek/prestigetencelmicropocket/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_24.jpg",
+    "image_file": "zepkaste-vzmetnice\\06_prestige-tencel-micropocket.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Rebalance",
+    "product_url": "https://lagea.com/izdelek/rebalance/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_34.jpg",
+    "image_file": "zepkaste-vzmetnice\\07_rebalance.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Reposse",
+    "product_url": "https://lagea.com/izdelek/reposse/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/05/reposse-.webp",
+    "image_file": "zepkaste-vzmetnice\\08_reposse.webp",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Romantic",
+    "product_url": "https://lagea.com/izdelek/romantic/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_30.jpg",
+    "image_file": "zepkaste-vzmetnice\\09_romantic.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Valtrazza",
+    "product_url": "https://lagea.com/izdelek/valtrazza/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/Lagea_lezisca_14.jpg",
+    "image_file": "zepkaste-vzmetnice\\10_valtrazza.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Opal",
+    "product_url": "https://lagea.com/izdelek/opal/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_16.jpg",
+    "image_file": "zepkaste-vzmetnice\\11_opal.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Titanium",
+    "product_url": "https://lagea.com/izdelek/titanium/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_18.jpg",
+    "image_file": "zepkaste-vzmetnice\\12_titanium.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Hotel 5 star",
+    "product_url": "https://lagea.com/izdelek/hotel-5-star-2/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_20.jpg",
+    "image_file": "zepkaste-vzmetnice\\13_hotel-5-star.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Euforia",
+    "product_url": "https://lagea.com/izdelek/euforia/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_22.jpg",
+    "image_file": "zepkaste-vzmetnice\\14_euforia.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Silver Deluxe",
+    "product_url": "https://lagea.com/izdelek/silver-deluxe/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_26.jpg",
+    "image_file": "zepkaste-vzmetnice\\15_silver-deluxe.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Nirvana",
+    "product_url": "https://lagea.com/izdelek/nirvana/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_28.jpg",
+    "image_file": "zepkaste-vzmetnice\\16_nirvana.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Romance",
+    "product_url": "https://lagea.com/izdelek/romance/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/zepkasta-vzmetnica-romance.jpg",
+    "image_file": "zepkaste-vzmetnice\\17_romance.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "zepkaste-vzmetnice",
+    "name": "Orion Antialergik",
+    "product_url": "https://lagea.com/izdelek/orion-antialergik/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_38.jpg",
+    "image_file": "zepkaste-vzmetnice\\18_orion-antialergik.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "lezisca-iz-pene",
+    "name": "Fresh",
+    "product_url": "https://lagea.com/izdelek/fresh/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Lagea_lezisca_48.jpg",
+    "image_file": "lezisca-iz-pene\\01_fresh.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "lezisca-iz-pene",
+    "name": "Pariz Plus",
+    "product_url": "https://lagea.com/izdelek/pariz-plus/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_44.jpg",
+    "image_file": "lezisca-iz-pene\\02_pariz-plus.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "lezisca-iz-pene",
+    "name": "Standard",
+    "product_url": "https://lagea.com/izdelek/standard/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_46.jpg",
+    "image_file": "lezisca-iz-pene\\03_standard.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "lezisca-iz-pene",
+    "name": "Silverlife",
+    "product_url": "https://lagea.com/izdelek/silverlife/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/lezisce-iz-pene-silverlife.jpg",
+    "image_file": "lezisca-iz-pene\\04_silverlife.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "latex-lezisca",
+    "name": "Blue Idea",
+    "product_url": "https://lagea.com/izdelek/blue-idea/",
+    "image_url": "https://lagea.com/wp-content/uploads/2022/03/latex-lezisce-blue-idea.jpg",
+    "image_file": "latex-lezisca\\01_blue-idea.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "latex-lezisca",
+    "name": "Hypoallergenic Innergetic®",
+    "product_url": "https://lagea.com/izdelek/hypoallergenic-innergetic/",
+    "image_url": "https://lagea.com/wp-content/uploads/2022/03/latex-lezisce-hypoallergenic-innergetic.jpg",
+    "image_file": "latex-lezisca\\02_hypoallergenic-innergetic.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "otroska-lezisca",
+    "name": "Otroško ležišče iz pene Baby Merkur",
+    "product_url": "https://lagea.com/izdelek/otrosko-lezisce-iz-pene-baby-merkur/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_52.jpg",
+    "image_file": "otroska-lezisca\\01_otroko-leie-iz-pene-baby-merkur.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "otroska-lezisca",
+    "name": "Otroška vzmetnica Merkur",
+    "product_url": "https://lagea.com/izdelek/otroska-vzmetnica-merkur/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_54.jpg",
+    "image_file": "otroska-lezisca\\02_otroka-vzmetnica-merkur.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "otroska-lezisca",
+    "name": "Otroško ležišče iz pene Baby Alergo",
+    "product_url": "https://lagea.com/izdelek/otrosko-lezisce-iz-pene-baby-alergo/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_56.jpg",
+    "image_file": "otroska-lezisca\\03_otroko-leie-iz-pene-baby-alergo.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "otroska-lezisca",
+    "name": "Otroška vzmetnica Baby Panda",
+    "product_url": "https://lagea.com/izdelek/otroska-vzmetnica-baby-panda/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Lagea_lezisca_58.jpg",
+    "image_file": "otroska-lezisca\\04_otroka-vzmetnica-baby-panda.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Aurora",
+    "product_url": "https://lagea.com/izdelek/postelja-aurora/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/09/postelja-aurora-1.jpg",
+    "image_file": "box-spring-postelje\\01_postelja-aurora.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Aurora XXL",
+    "product_url": "https://lagea.com/izdelek/postelja-aurora-xxl/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/postelja-aurora-xxl-1.jpg",
+    "image_file": "box-spring-postelje\\02_postelja-aurora-xxl.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Berni",
+    "product_url": "https://lagea.com/izdelek/postelja-berni/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/postelja-berni-1.jpg",
+    "image_file": "box-spring-postelje\\03_postelja-berni.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Berni 1",
+    "product_url": "https://lagea.com/izdelek/postelja-berni-1/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/postelja-berni-15-1.jpg",
+    "image_file": "box-spring-postelje\\04_postelja-berni-1.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Berni 2",
+    "product_url": "https://lagea.com/izdelek/postelja-berni-2/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/postelja-berni-3.jpg",
+    "image_file": "box-spring-postelje\\05_postelja-berni-2.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Berni SB",
+    "product_url": "https://lagea.com/izdelek/postelja-berni-sb/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/postelja-berni-2.jpg",
+    "image_file": "box-spring-postelje\\06_postelja-berni-sb.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Hana I",
+    "product_url": "https://lagea.com/izdelek/postelja-hana-i/",
+    "image_url": "https://lagea.com/wp-content/uploads/2023/04/Hana-I-vstopna.png",
+    "image_file": "box-spring-postelje\\07_postelja-hana-i.png",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Hana II",
+    "product_url": "https://lagea.com/izdelek/postelja-hana-ii/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/Hana-II-vstopna-slika.png",
+    "image_file": "box-spring-postelje\\08_postelja-hana-ii.png",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Hana SB",
+    "product_url": "https://lagea.com/izdelek/postelja-hana-sb/",
+    "image_url": "https://lagea.com/wp-content/uploads/2023/04/Hana-SB-vstopna.png",
+    "image_file": "box-spring-postelje\\09_postelja-hana-sb.png",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Lagea Box Spring",
+    "product_url": "https://lagea.com/izdelek/postelja-lagea-box-spring/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/lagea-box-spring.jpg",
+    "image_file": "box-spring-postelje\\10_postelja-lagea-box-spring.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Leda",
+    "product_url": "https://lagea.com/izdelek/postelja-leda/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/leda-1.jpg",
+    "image_file": "box-spring-postelje\\11_postelja-leda.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Leda 1",
+    "product_url": "https://lagea.com/izdelek/postelja-leda-1/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/leda-2.jpg",
+    "image_file": "box-spring-postelje\\12_postelja-leda-1.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Leda 2",
+    "product_url": "https://lagea.com/izdelek/postelja-leda-2/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/leda-4.jpg",
+    "image_file": "box-spring-postelje\\13_postelja-leda-2.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Leda SB",
+    "product_url": "https://lagea.com/izdelek/postelja-leda-sb/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/leda-3.jpg",
+    "image_file": "box-spring-postelje\\14_postelja-leda-sb.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Mojca",
+    "product_url": "https://lagea.com/izdelek/postelja-mojca/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/mojca-1.jpg",
+    "image_file": "box-spring-postelje\\15_postelja-mojca.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Mojca 1",
+    "product_url": "https://lagea.com/izdelek/postelja-mojca-1/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/mojca-4.jpg",
+    "image_file": "box-spring-postelje\\16_postelja-mojca-1.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Mojca 2",
+    "product_url": "https://lagea.com/izdelek/postelja-mojca-2/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/mojca-5.jpg",
+    "image_file": "box-spring-postelje\\17_postelja-mojca-2.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Mojca SB",
+    "product_url": "https://lagea.com/izdelek/postelja-mojca-sb/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/mojca-4.jpg",
+    "image_file": "box-spring-postelje\\18_postelja-mojca-sb.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Sia",
+    "product_url": "https://lagea.com/izdelek/postelja-sia/",
+    "image_url": "https://lagea.com/wp-content/uploads/2022/03/sia-1.jpg",
+    "image_file": "box-spring-postelje\\19_postelja-sia.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Sia",
+    "product_url": "https://lagea.com/izdelek/postelja-sia-2/",
+    "image_url": "https://lagea.com/wp-content/uploads/2022/03/sia-1.jpg",
+    "image_file": "box-spring-postelje\\20_postelja-sia.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Soraya",
+    "product_url": "https://lagea.com/izdelek/postelja-soraya/",
+    "image_url": "https://lagea.com/wp-content/uploads/2023/04/soraya.png",
+    "image_file": "box-spring-postelje\\21_postelja-soraya.png",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Soraya I",
+    "product_url": "https://lagea.com/izdelek/postelja-soraya-i/",
+    "image_url": "https://lagea.com/wp-content/uploads/2023/04/soraya-i.png",
+    "image_file": "box-spring-postelje\\22_postelja-soraya-i.png",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Vito",
+    "product_url": "https://lagea.com/izdelek/postelja-vito/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/vito-1.jpg",
+    "image_file": "box-spring-postelje\\23_postelja-vito.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "box-spring-postelje",
+    "name": "Postelja Vito 1",
+    "product_url": "https://lagea.com/izdelek/postelja-vito-1/",
+    "image_url": "https://lagea.com/wp-content/uploads/2024/08/vito-7.jpg",
+    "image_file": "box-spring-postelje\\24_postelja-vito-1.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Lea",
+    "product_url": "https://lagea.com/izdelek/lea/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Screenshot-2026-03-12-at-10.25.37.png",
+    "image_file": "vzglavniki\\01_lea.png",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Light Dream",
+    "product_url": "https://lagea.com/izdelek/lightdream/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.26.45.png",
+    "image_file": "vzglavniki\\02_light-dream.png",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Medic comfort",
+    "product_url": "https://lagea.com/izdelek/medic-comfort/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Screenshot-2026-03-12-at-10.25.50.png",
+    "image_file": "vzglavniki\\03_medic-comfort.png",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Premium bombaž",
+    "product_url": "https://lagea.com/izdelek/premium-bombaz/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Screenshot-2026-03-12-at-10.26.01.png",
+    "image_file": "vzglavniki\\04_premium-bomba.png",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Gel Memory",
+    "product_url": "https://lagea.com/izdelek/gelmemory/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.26.34.png",
+    "image_file": "vzglavniki\\05_gel-memory.png",
+    "status": "ok"
+  },
+  {
+    "category": "vzglavniki",
+    "name": "Latex natur",
+    "product_url": "https://lagea.com/izdelek/latex-natur/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Screenshot-2026-03-12-at-10.26.17.png",
+    "image_file": "vzglavniki\\06_latex-natur.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-podi",
+    "name": "Leseni posteljni pod (latofleks) Basis 18F",
+    "product_url": "https://lagea.com/izdelek/leseni-posteljni-pod-latofleks-basis-18f/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/BASIS-F.png",
+    "image_file": "posteljni-podi\\01_leseni-posteljni-pod-latofleks-basis-18f.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-podi",
+    "name": "Leseni posteljni pod (latofleks) Dream Special",
+    "product_url": "https://lagea.com/izdelek/leseni-posteljni-pod-latofleks-dream-special/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/dream-special-F.png",
+    "image_file": "posteljni-podi\\02_leseni-posteljni-pod-latofleks-dream-special.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-podi",
+    "name": "Leseni posteljni pod (latoflex) Standard 50F",
+    "product_url": "https://lagea.com/izdelek/leseni-posteljni-pod-latoflex-standard-50f/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/dream-standard-50F.jpg",
+    "image_file": "posteljni-podi\\03_leseni-posteljni-pod-latoflex-standard-50f.jpg",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-podi",
+    "name": "Leseni posteljni pod (latoflex) Standard GN",
+    "product_url": "https://lagea.com/izdelek/leseni-posteljni-pod-latoflex-standard-gn/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/00-STANDARD-GN.png",
+    "image_file": "posteljni-podi\\04_leseni-posteljni-pod-latoflex-standard-gn.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-podi",
+    "name": "Leseni posteljni pod (latoflex) Standard motorni",
+    "product_url": "https://lagea.com/izdelek/leseni-posteljni-pod-latoflex-standard-motorni/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/STANDARD-M.png",
+    "image_file": "posteljni-podi\\05_leseni-posteljni-pod-latoflex-standard-motorni.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-nadvlozki",
+    "name": "Simple Antialergik",
+    "product_url": "https://lagea.com/izdelek/simple-antialergik/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Nadvlozek_SIMPLE-ANTIALERGIK-scaled.png",
+    "image_file": "posteljni-nadvlozki\\01_simple-antialergik.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-nadvlozki",
+    "name": "Klasik 5",
+    "product_url": "https://lagea.com/izdelek/klasik-5/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Nadvlozek_KLASIK-5-scaled.png",
+    "image_file": "posteljni-nadvlozki\\02_klasik-5.png",
+    "status": "ok"
+  },
+  {
+    "category": "posteljni-nadvlozki",
+    "name": "Memory 5",
+    "product_url": "https://lagea.com/izdelek/memory-5/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/06/Nadvlozek_MEMORY-5-scaled.png",
+    "image_file": "posteljni-nadvlozki\\03_memory-5.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Brisača 450g",
+    "product_url": "https://lagea.com/izdelek/brisaca450g/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.20.56.png",
+    "image_file": "hotelski-tekstil\\01_brisaa-450g.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Brisača 500g",
+    "product_url": "https://lagea.com/izdelek/brisaca-500g/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.21.07.png",
+    "image_file": "hotelski-tekstil\\02_brisaa-500g.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Brisača Grška Bordura",
+    "product_url": "https://lagea.com/izdelek/brisacagrskabordura/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.21.26.png",
+    "image_file": "hotelski-tekstil\\03_brisaa-grka-bordura.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Brisača za pred kad",
+    "product_url": "https://lagea.com/izdelek/brisaca-za-pred-kad/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/Screenshot-2026-03-12-at-10.21.54.png",
+    "image_file": "hotelski-tekstil\\04_brisaa-za-pred-kad.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Brisača za savno",
+    "product_url": "https://lagea.com/izdelek/brisacazasavno/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/Screenshot-2026-03-12-at-10.22.19.png",
+    "image_file": "hotelski-tekstil\\05_brisaa-za-savno.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Jogi rjuha Platno",
+    "product_url": "https://lagea.com/izdelek/jogi-rjuha-platno/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/JogiRjuha_saten_bela-e1773651668675.png",
+    "image_file": "hotelski-tekstil\\06_jogi-rjuha-platno.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Jogi rjuha Saten",
+    "product_url": "https://lagea.com/izdelek/jogi-rjuha-saten/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/JogiRjuha_saten_bela-1-e1773652256953.png",
+    "image_file": "hotelski-tekstil\\07_jogi-rjuha-saten.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Kopalni plašč",
+    "product_url": "https://lagea.com/izdelek/kopalniplasc/",
+    "image_url": "https://lagea.com/wp-content/uploads/2026/03/kopalni_plasc-scaled.png",
+    "image_file": "hotelski-tekstil\\08_kopalni-pla.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Odeja Antialergik",
+    "product_url": "https://lagea.com/izdelek/odeja-antialergik/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/kovter-scaled.jpeg",
+    "image_file": "hotelski-tekstil\\09_odeja-antialergik.jpeg",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Odeja Light Dream",
+    "product_url": "https://lagea.com/izdelek/odejalightdream/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/kovter-1-scaled.jpeg",
+    "image_file": "hotelski-tekstil\\10_odeja-light-dream.jpeg",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Odeja Luxory",
+    "product_url": "https://lagea.com/izdelek/luxory/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/kovter-1-scaled.jpeg",
+    "image_file": "hotelski-tekstil\\11_odeja-luxory.jpeg",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Odeja Medic Comfort",
+    "product_url": "https://lagea.com/izdelek/odeja-medic-comfort/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/kovter-scaled.jpeg",
+    "image_file": "hotelski-tekstil\\12_odeja-medic-comfort.jpeg",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Odeja Premium Bombaž",
+    "product_url": "https://lagea.com/izdelek/odeja-premium-bombaz/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/kovter-1-scaled.jpeg",
+    "image_file": "hotelski-tekstil\\13_odeja-premium-bomba.jpeg",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Prevleka za odejo Platno",
+    "product_url": "https://lagea.com/izdelek/prevleka-za-odejoplatno/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/prevleka_saten.png",
+    "image_file": "hotelski-tekstil\\14_prevleka-za-odejo-platno.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Prevleka za odejo Saten",
+    "product_url": "https://lagea.com/izdelek/prevleka-za-odejo-saten/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/prevleka_saten.png",
+    "image_file": "hotelski-tekstil\\15_prevleka-za-odejo-saten.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Prevleka za vzglavnik Platno",
+    "product_url": "https://lagea.com/izdelek/prevleka-za-vzglavnik-platno/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/prevleka_vzglavnik_saten-scaled.png",
+    "image_file": "hotelski-tekstil\\16_prevleka-za-vzglavnik-platno.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Prevleka za vzglavnik Saten",
+    "product_url": "https://lagea.com/izdelek/prevleka-za-vzglavnik-saten/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/prevleka_vzglavnik_saten-scaled.png",
+    "image_file": "hotelski-tekstil\\17_prevleka-za-vzglavnik-saten.png",
+    "status": "ok"
+  },
+  {
+    "category": "hotelski-tekstil",
+    "name": "Rjuha nepremočljiva",
+    "product_url": "https://lagea.com/izdelek/rjuha-nepremocljiva/",
+    "image_url": "https://lagea.com/wp-content/uploads/2020/07/zlozena_rjuha-scaled.jpg",
+    "image_file": "hotelski-tekstil\\18_rjuha-nepremoljiva.jpg",
+    "status": "ok"
+  }
+]
